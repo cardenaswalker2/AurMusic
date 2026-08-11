@@ -1,0 +1,429 @@
+/* Reset y Variables Globales */
+:root {
+    --bg-dark: #07080F;
+    --card-bg: rgba(15, 17, 30, 0.7);
+    --border-color: rgba(255, 255, 255, 0.08);
+    --accent-pink: #FF007F;
+    --accent-neon: #00F3FF;
+    --accent-purple: #8A2BE2;
+    --text-primary: #FFFFFF;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+    --text-muted: rgba(255, 255, 255, 0.4);
+    --font-outfit: 'Outfit', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    font-family: var(--font-outfit);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Fondo Aurora Animado */
+.aurora-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    overflow: hidden;
+    background: radial-gradient(circle at bottom, #0f1026 0%, #07080f 100%);
+}
+
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.15;
+    animation: moveBlob 25s infinite alternate ease-in-out;
+}
+
+.blob-pink {
+    background-color: var(--accent-pink);
+    width: 400px;
+    height: 400px;
+    top: -100px;
+    right: -100px;
+    animation-duration: 20s;
+}
+
+.blob-purple {
+    background-color: var(--accent-purple);
+    width: 500px;
+    height: 500px;
+    bottom: -150px;
+    left: -100px;
+    animation-duration: 25s;
+}
+
+.blob-blue {
+    background-color: var(--accent-neon);
+    width: 350px;
+    height: 350px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation-duration: 30s;
+}
+
+@keyframes moveBlob {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(80px, -60px) scale(1.1);
+    }
+    100% {
+        transform: translate(-50px, 40px) scale(0.95);
+    }
+}
+
+/* Contenedor Principal */
+.main-container {
+    width: 100%;
+    max-width: 480px;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Encabezado */
+.app-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.logo-title {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #FFFFFF 0%, rgba(255, 255, 255, 0.7) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 4px;
+}
+
+.logo-subtitle {
+    font-size: 14px;
+    color: var(--text-secondary);
+    font-weight: 300;
+}
+
+/* Tarjeta Glassmorphism */
+.glass-card {
+    background: var(--card-bg);
+    border: 1px border-color var(--border-color);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 24px;
+    padding: 32px 24px;
+    width: 100%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--border-color);
+    margin-bottom: 24px;
+}
+
+.card-header {
+    margin-bottom: 16px;
+}
+
+.card-header h2 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.badge-container {
+    display: flex;
+    gap: 8px;
+}
+
+.badge {
+    background: rgba(255, 255, 255, 0.05);
+    border: 0.5px solid var(--border-color);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--accent-neon);
+    letter-spacing: 0.5px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin-bottom: 28px;
+}
+
+/* Botón de Descarga */
+.download-button {
+    background: linear-gradient(135deg, var(--accent-pink) 0%, #D4006A 100%);
+    border: none;
+    outline: none;
+    color: var(--text-primary);
+    width: 100%;
+    padding: 16px 24px;
+    border-radius: 16px;
+    font-family: var(--font-outfit);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 8px 24px rgba(255, 0, 127, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    margin-bottom: 28px;
+}
+
+.download-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(255, 0, 127, 0.5),
+                0 0 15px rgba(255, 0, 127, 0.2);
+}
+
+.download-button:active {
+    transform: translateY(1px);
+    box-shadow: 0 4px 12px rgba(255, 0, 127, 0.3);
+}
+
+.btn-icon {
+    font-size: 18px;
+}
+
+/* Información Rejilla */
+.info-section {
+    margin-bottom: 28px;
+}
+
+.info-section h3, .features-section h3 {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.info-item {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.info-label {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.info-value {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Lista de Características */
+.features-section {
+    margin-bottom: 24px;
+}
+
+.features-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 0.5px solid var(--border-color);
+    padding: 10px 12px;
+    border-radius: 12px;
+}
+
+.feature-emoji {
+    font-size: 16px;
+}
+
+.feature-name {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+/* Botón Saber Más */
+.learn-more-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--text-secondary);
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-family: var(--font-outfit);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.secondary-btn:hover {
+    border-color: var(--accent-neon);
+    color: var(--text-primary);
+    background: rgba(0, 243, 255, 0.02);
+}
+
+.arrow-icon {
+    font-size: 10px;
+    transition: transform 0.3s ease;
+}
+
+.secondary-btn.active .arrow-icon {
+    transform: rotate(180deg);
+}
+
+/* Panel Deslizable */
+.details-pane {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pane-content {
+    padding-bottom: 24px;
+}
+
+.separator {
+    border: none;
+    height: 1px;
+    background: var(--border-color);
+    margin-bottom: 20px;
+}
+
+.detail-block {
+    margin-bottom: 20px;
+}
+
+.detail-block h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--accent-neon);
+    margin-bottom: 8px;
+}
+
+.detail-block p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+}
+
+.detail-block ul, .detail-block ol {
+    padding-left: 20px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.detail-block li {
+    margin-bottom: 6px;
+}
+
+.detail-block strong {
+    color: var(--text-primary);
+}
+
+/* Advertencia */
+.disclaimer-box {
+    display: flex;
+    gap: 12px;
+    background: rgba(255, 179, 0, 0.05);
+    border: 1px solid rgba(255, 179, 0, 0.15);
+    padding: 12px 16px;
+    border-radius: 14px;
+    margin-top: 12px;
+}
+
+.disclaimer-icon {
+    font-size: 16px;
+}
+
+.disclaimer-text {
+    font-size: 12px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Footer */
+.app-footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.footer-sub {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+/* Animaciones */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive para celulares muy pequeños */
+@media (max-width: 360px) {
+    .glass-card {
+        padding: 24px 16px;
+    }
+    .info-grid, .features-list {
+        grid-template-columns: 1fr;
+    }
+}

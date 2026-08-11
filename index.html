@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descargar AurMusic - Versión de Prueba</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts API -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fondo Aurora Animado -->
+    <div class="aurora-bg">
+        <div class="blob blob-pink"></div>
+        <div class="blob blob-purple"></div>
+        <div class="blob blob-blue"></div>
+    </div>
+
+    <div class="main-container">
+        <!-- Encabezado superior -->
+        <header class="app-header">
+            <h1 class="logo-title">AurMusic</h1>
+            <p class="logo-subtitle">Tu música. Tu experiencia. Tu Aurora.</p>
+        </header>
+
+        <!-- Tarjeta Principal (Glassmorphism) -->
+        <main class="glass-card">
+            <div class="card-header">
+                <h2 id="app-title">AurMusic</h2>
+                <div class="badge-container">
+                    <span class="badge" id="badge-version">1.0 Beta</span>
+                    <span class="badge" id="badge-platform">Android</span>
+                    <span class="badge" id="badge-type">APK</span>
+                </div>
+            </div>
+
+            <p class="description">
+                Descarga la versión de prueba de AurMusic para Android y disfruta de tu música con una experiencia moderna, fluida y personalizada.
+            </p>
+
+            <!-- Botón Principal de Descarga -->
+            <button class="download-button" id="download-btn">
+                <span class="btn-icon">↓</span>
+                <span class="btn-text">DESCARGAR APK</span>
+            </button>
+
+            <!-- Información detallada en rejilla -->
+            <section class="info-section">
+                <h3>Información de la versión</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Versión</span>
+                        <span class="info-value" id="info-version">1.0 Beta</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Plataforma</span>
+                        <span class="info-value" id="info-platform">Android</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Formato</span>
+                        <span class="info-value" id="info-filetype">APK</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Estado</span>
+                        <span class="info-value" id="info-status">Pruebas</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ¿Qué puedes probar? -->
+            <section class="features-section">
+                <h3>¿Qué puedes probar en esta Beta?</h3>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <span class="feature-emoji">🎵</span>
+                        <span class="feature-name">Reproducción local</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-emoji">▶️</span>
+                        <span class="feature-name">Reproductor online</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-emoji">🔎</span>
+                        <span class="feature-name">Buscador integrado</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-emoji">✨</span>
+                        <span class="feature-name">Interfaz Aurora</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Botón "Saber más" -->
+            <div class="learn-more-container">
+                <button class="secondary-btn" id="toggle-details-btn">
+                    <span>Ver detalles y guía de instalación</span>
+                    <span class="arrow-icon">▼</span>
+                </button>
+            </div>
+
+            <!-- Sección Expandible de Detalles -->
+            <div class="details-pane" id="details-pane">
+                <div class="pane-content">
+                    <hr class="separator">
+                    
+                    <div class="detail-block">
+                        <h4>¿Qué es AurMusic?</h4>
+                        <p>AurMusic es un reproductor de música premium e inteligente que unifica tu biblioteca offline (los archivos de audio en tu dispositivo) y el contenido online de YouTube en una sola experiencia fluida y sin cortes.</p>
+                    </div>
+
+                    <div class="detail-block">
+                        <h4>Características Principales</h4>
+                        <ul>
+                            <li><strong>Doble Fuente:</strong> Explora y busca música online o reproduce tus archivos locales MP3/FLAC al instante.</li>
+                            <li><strong>Mini Reproductor Integrado:</strong> Minimiza el reproductor online para seguir buscando música por toda la app de forma ininterrumpida.</li>
+                            <li><strong>Picture-in-Picture (PiP):</strong> Sal al Home de tu teléfono y sigue viendo el video musical de fondo mientras usas otras aplicaciones.</li>
+                            <li><strong>Diseño Aurora:</strong> Interfaz oscura premium con acentos neón y transiciones fluidas.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-block">
+                        <h4>¿Cómo instalar el archivo APK?</h4>
+                        <ol>
+                            <li>Pulsa el botón <strong>Descargar APK</strong> de arriba.</li>
+                            <li>Abre el archivo descargado desde tu navegador o explorador de archivos.</li>
+                            <li>Si Android te muestra una advertencia de seguridad sobre <strong>"Fuentes desconocidas"</strong>, ve a Ajustes y activa el permiso para instalar aplicaciones desde esta fuente (es un paso de seguridad estándar al instalar apps fuera de Google Play).</li>
+                            <li>Presiona <strong>Instalar</strong> y ¡listo!</li>
+                        </ol>
+                    </div>
+
+                    <div class="detail-block">
+                        <h4>Detalles Técnicos (Explicados Fácil)</h4>
+                        <p>AurMusic está desarrollada con tecnología moderna multiplataforma para garantizar un rendimiento óptimo de batería, almacenamiento local ultra-seguro para tus configuraciones y listas de reproducción (SQLite) y un sistema avanzado para evitar pérdidas de reproducción durante la navegación.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nota de advertencia -->
+            <div class="disclaimer-box">
+                <span class="disclaimer-icon">⚠️</span>
+                <p class="disclaimer-text">
+                    Esta es una versión de prueba. Pueden existir errores o funciones en desarrollo. Tu feedback será muy útil para mejorar AurMusic.
+                </p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>AurMusic &copy; 2026</p>
+            <p class="footer-sub">Versión de prueba privada</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
